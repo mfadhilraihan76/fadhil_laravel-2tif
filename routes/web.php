@@ -8,7 +8,7 @@ use App\Http\Controllers\PelangganController;
 use App\Http\Controllers\UserController;
 
 Route::get('/', function () {
-    return view('welcome');
+    return redirect()->route('dashboard');
 });
 
 Route::get('/home', [HomeController::class, 'index']);
